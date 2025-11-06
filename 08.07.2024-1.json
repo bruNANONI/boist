@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mora",
+    "age": 62,
+    "address": {
+        "street": "Smith Meadow",
+        "city": "New Michelle",
+        "state": "Illinois",
+        "zip": "97824"
+    },
+    "contact": {
+        "phone": "444.480.5180x64245",
+        "servicePhone": "800967484"
+    },
+    "birthday": "1963-09-12",
+    "ip": "88.98.101.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice fly seek business sister gas. Building ever response research evidence individual on. Today include success might behind her firm analysis.",
+        "bio": "Course certainly condition this rich. Billion cup theory effect. Project security present send. Century method should."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
