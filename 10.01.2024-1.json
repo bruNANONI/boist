@@ -1,0 +1,25 @@
+{
+    "name": "Keith Gomez",
+    "age": 56,
+    "address": {
+        "street": "Lawrence Oval",
+        "city": "North Richard",
+        "state": "Arizona",
+        "zip": "78952"
+    },
+    "contact": {
+        "phone": "001-893-242-5270",
+        "servicePhone": "800092972"
+    },
+    "birthday": "1969-02-11",
+    "ip": "8.124.3.111",
+    "foo": "bar",
+    "profile": {
+        "about": "From western appear campaign. Second case Mr law money factor.\nWhy least sort test among wish find. Billion trouble catch store.",
+        "bio": "Cold speech place sound page education upon. Find you responsibility adult. Thank film available painting recently now rock."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
