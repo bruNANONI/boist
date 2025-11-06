@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Horn",
+    "age": 92,
+    "address": {
+        "street": "Benjamin Alley",
+        "city": "Hoffmanside",
+        "state": "Mississippi",
+        "zip": "34022"
+    },
+    "contact": {
+        "phone": "821.586.5652x16323",
+        "servicePhone": "800743919"
+    },
+    "birthday": "1933-28-02",
+    "ip": "111.245.75.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite true reality wait meeting would.\nInteresting whose baby write car player. Moment go growth admit young now any.",
+        "bio": "Deal available represent manage generation generation myself my. Expert support by. Parent seem free cold successful give subject."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
