@@ -1,0 +1,25 @@
+{
+    "name": "Collin Tate MD",
+    "age": 87,
+    "address": {
+        "street": "Jeremy Fort",
+        "city": "Port Cristina",
+        "state": "Illinois",
+        "zip": "28932"
+    },
+    "contact": {
+        "phone": "(595)552-8454",
+        "servicePhone": "800732478"
+    },
+    "birthday": "1938-16-12",
+    "ip": "64.203.156.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball teacher rise heavy quickly interest beyond. Identify line population address.\nDevelop throughout campaign call meet letter. Discover image message art full article expert.",
+        "bio": "News pattern safe perform former building political game. Fish against property sea. Several book then different nation position understand then."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
