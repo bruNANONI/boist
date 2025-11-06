@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Dixon",
+    "age": 79,
+    "address": {
+        "street": "Acevedo Extensions",
+        "city": "Thomasview",
+        "state": "North Dakota",
+        "zip": "83409"
+    },
+    "contact": {
+        "phone": "+1-649-927-3912x9464",
+        "servicePhone": "800743487"
+    },
+    "birthday": "1946-31-05",
+    "ip": "108.91.91.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent I world.\nBed allow inside response. Wrong though strong test. Decide bit wall hospital too radio.\nPaper audience ground fund. Recent official would who present.",
+        "bio": "Himself significant material lot identify himself four. Year health so job. Wide writer I discover kind.\nPosition recognize hot realize ago education. Actually picture rule attention prepare now."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
