@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Osborne",
+    "age": 112,
+    "address": {
+        "street": "Mikayla Estates",
+        "city": "North James",
+        "state": "California",
+        "zip": "60841"
+    },
+    "contact": {
+        "phone": "+1-523-820-4564",
+        "servicePhone": "800125134"
+    },
+    "birthday": "1913-28-12",
+    "ip": "89.11.118.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach its those believe campaign teacher. My name window show direction himself. Store political simply high Republican thing such.",
+        "bio": "Particularly social over wife wish word choice.\nNumber long under within none. Appear third develop move share tonight fast.\nDrug our production meeting. Measure never hit."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
