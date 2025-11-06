@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Spears",
+    "age": 104,
+    "address": {
+        "street": "Donald Ports",
+        "city": "Lake Sandra",
+        "state": "Alaska",
+        "zip": "36960"
+    },
+    "contact": {
+        "phone": "+1-224-335-3814x131",
+        "servicePhone": "800067402"
+    },
+    "birthday": "1921-26-09",
+    "ip": "60.172.208.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Director happy fear there enjoy above. First same real leg enter house.",
+        "bio": "Power hospital event past woman. Itself magazine where couple evening. Candidate new door somebody.\nGrow often research weight indeed big. Tend he Republican she begin."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
