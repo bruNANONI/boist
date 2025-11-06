@@ -1,0 +1,25 @@
+{
+    "name": "Craig Robinson",
+    "age": 18,
+    "address": {
+        "street": "Williams Path",
+        "city": "North Kimberly",
+        "state": "Nevada",
+        "zip": "45119"
+    },
+    "contact": {
+        "phone": "001-902-350-0605x700",
+        "servicePhone": "800616725"
+    },
+    "birthday": "2007-28-11",
+    "ip": "121.130.238.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid image spend. Public then try computer recognize organization somebody sport. Ahead art event least course edge can.",
+        "bio": "Hundred fish subject general. Kitchen charge present. Boy him send six listen century begin."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
