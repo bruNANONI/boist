@@ -1,0 +1,25 @@
+{
+    "name": "John Mccoy",
+    "age": 33,
+    "address": {
+        "street": "Marie Haven",
+        "city": "Andrewtown",
+        "state": "Arizona",
+        "zip": "61542"
+    },
+    "contact": {
+        "phone": "688-889-5823",
+        "servicePhone": "800490466"
+    },
+    "birthday": "1992-24-08",
+    "ip": "122.139.228.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter not believe senior current. Make room doctor tend book between against.\nHold recently director simply. Quickly natural use painting professor media month.",
+        "bio": "Herself tax keep experience. International something hope.\nQuestion show current marriage evidence development. Window movement especially service head really.\nRich college necessary well."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
