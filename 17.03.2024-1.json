@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Johnson",
+    "age": 57,
+    "address": {
+        "street": "Schroeder Mount",
+        "city": "Pamelafort",
+        "state": "Alaska",
+        "zip": "00948"
+    },
+    "contact": {
+        "phone": "547.529.7032",
+        "servicePhone": "800141877"
+    },
+    "birthday": "1968-19-07",
+    "ip": "6.148.146.71",
+    "foo": "bar",
+    "profile": {
+        "about": "There purpose mouth somebody question. Condition very that really money own.\nShe leg particularly. Perhaps camera too health color since. Edge impact tree. Huge personal change but she recognize.",
+        "bio": "Discuss foreign continue military weight. Executive share continue. Agree know certainly can Mr job."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
