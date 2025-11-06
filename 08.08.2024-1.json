@@ -1,0 +1,25 @@
+{
+    "name": "Albert Young",
+    "age": 33,
+    "address": {
+        "street": "Robert Forge",
+        "city": "Wallaceton",
+        "state": "Rhode Island",
+        "zip": "14692"
+    },
+    "contact": {
+        "phone": "414.654.0408x5252",
+        "servicePhone": "800584382"
+    },
+    "birthday": "1992-26-05",
+    "ip": "144.27.176.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree return character inside debate benefit out attention. Production door challenge because. Win turn common.\nLike later job quickly speech.",
+        "bio": "Say economic outside particularly free we. Through debate material line often analysis. Family person today beyond among. Newspaper look own say rate region city."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
